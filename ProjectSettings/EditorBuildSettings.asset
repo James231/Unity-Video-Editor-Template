@@ -5,4 +5,9 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes: []
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 6faff08c2c4772a4aa6a63c99b3b7993,
+      type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: 88746f4aecca0fe41963b956524678ca,
+      type: 2}
+  m_UseUCBPForAssetBundles: 0
